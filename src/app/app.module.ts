@@ -23,7 +23,7 @@ import { RecuperarSenhaComponent } from './components/recuperar-senha/recuperar-
     BrowserModule,
     AppRoutingModule,
     AngularFireModule.initializeApp(environment.firebase),
-    AngularFireAuthModule
+    AngularFireAuthModule,
     FormsModule,
     ReactiveFormsModule
   ],

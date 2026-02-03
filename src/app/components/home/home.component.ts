@@ -17,6 +17,7 @@ export class HomeComponent {
   movies: MovieInterface[] = [];
   limit: number = 4; // 4 filmes no maximo por vez
   currentOffset: number = 0; // controle de visualização de filmes
+  selectedMovieToEdit: MovieInterface | null = null
 
   constructor(private databaseService: DatabaseService) {}
 
@@ -38,6 +39,10 @@ export class HomeComponent {
 
   toggleAddMovieModal(){
     this.showAddMovieModal = !this.showAddMovieModal; // abre e fecha o modal
+  }
+
+  openEditModal(movie: MovieInterface) {
+  this.selectedMovieToEdit = movie;
   }
 
   filterMovies(): void {

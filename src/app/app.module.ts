@@ -15,6 +15,7 @@ import { HomeComponent } from './components/home/home.component';
 import { AddMovieComponent } from './components/add-movie/add-movie.component';
 import { HeaderComponent } from './components/header/header.component';
 import { FooterComponent } from './components/footer/footer.component';
+import { EditMovieComponent } from './components/edit-movie/edit-movie.component';
 
 @NgModule({
   declarations: [
@@ -25,7 +26,8 @@ import { FooterComponent } from './components/footer/footer.component';
     HomeComponent,
     AddMovieComponent,
     HeaderComponent,
-    FooterComponent
+    FooterComponent,
+    EditMovieComponent
   ],
   imports: [
     BrowserModule,

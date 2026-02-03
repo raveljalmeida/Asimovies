@@ -11,13 +11,21 @@ import { AngularFireAuthModule } from '@angular/fire/compat/auth';
 import { environment } from '../environments/environments';
 import { CadastroComponent } from './components/cadastro/cadastro.component';
 import { RecuperarSenhaComponent } from './components/recuperar-senha/recuperar-senha.component';
+import { HomeComponent } from './components/home/home.component';
+import { AddMovieComponent } from './components/add-movie/add-movie.component';
+import { HeaderComponent } from './components/header/header.component';
+import { FooterComponent } from './components/footer/footer.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     LoginComponent,
     CadastroComponent,
-    RecuperarSenhaComponent
+    RecuperarSenhaComponent,
+    HomeComponent,
+    AddMovieComponent,
+    HeaderComponent,
+    FooterComponent
   ],
   imports: [
     BrowserModule,
